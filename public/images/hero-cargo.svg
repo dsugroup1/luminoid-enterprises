@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A84BC" stop-opacity="0.3"/>
+      <stop offset="40%" stop-color="#6B9FCC" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#C2D9EC" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2E5175" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#1B2E45" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="sunset" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8604A" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#F07B68" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#4A84BC" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <rect width="1200" height="900" fill="url(#sunset)"/>
+  <!-- Clouds -->
+  <ellipse cx="300" cy="120" rx="180" ry="40" fill="white" opacity="0.15"/>
+  <ellipse cx="800" cy="80" rx="220" ry="45" fill="white" opacity="0.1"/>
+  <!-- Water -->
+  <rect y="550" width="1200" height="350" fill="url(#water)"/>
+  <!-- Port/dock -->
+  <rect x="50" y="480" width="1100" height="70" fill="#243D5C" opacity="0.6" rx="4"/>
+  <!-- Containers rows -->
+  <g opacity="0.7">
+    <rect x="80" y="420" width="40" height="60" fill="#E8604A" rx="2"/>
+    <rect x="125" y="420" width="40" height="60" fill="#4A84BC" rx="2"/>
+    <rect x="170" y="420" width="40" height="60" fill="#2E5175" rx="2"/>
+    <rect x="215" y="435" width="40" height="45" fill="#E8604A" rx="2"/>
+    <rect x="260" y="435" width="40" height="45" fill="#C2D9EC" rx="2"/>
+    <rect x="350" y="400" width="40" height="80" fill="#3A6B9A" rx="2"/>
+    <rect x="395" y="400" width="40" height="80" fill="#E8604A" rx="2"/>
+    <rect x="440" y="420" width="40" height="60" fill="#6B9FCC" rx="2"/>
+    <rect x="485" y="420" width="40" height="60" fill="#2E5175" rx="2"/>
+    <rect x="600" y="410" width="40" height="70" fill="#4A84BC" rx="2"/>
+    <rect x="645" y="410" width="40" height="70" fill="#E8604A" rx="2"/>
+    <rect x="690" y="430" width="40" height="50" fill="#95BCD9" rx="2"/>
+    <rect x="800" y="400" width="40" height="80" fill="#E8604A" rx="2"/>
+    <rect x="845" y="400" width="40" height="80" fill="#3A6B9A" rx="2"/>
+    <rect x="890" y="420" width="40" height="60" fill="#C2D9EC" rx="2"/>
+    <rect x="935" y="420" width="40" height="60" fill="#2E5175" rx="2"/>
+    <rect x="980" y="435" width="40" height="45" fill="#4A84BC" rx="2"/>
+    <rect x="1025" y="435" width="40" height="45" fill="#E8604A" rx="2"/>
+  </g>
+  <!-- Cranes -->
+  <g opacity="0.5">
+    <rect x="300" y="200" width="8" height="280" fill="#1B2E45"/>
+    <rect x="250" y="200" width="110" height="6" fill="#1B2E45"/>
+    <rect x="700" y="180" width="8" height="300" fill="#1B2E45"/>
+    <rect x="640" y="180" width="120" height="6" fill="#1B2E45"/>
+    <rect x="950" y="220" width="8" height="260" fill="#1B2E45"/>
+    <rect x="900" y="220" width="100" height="6" fill="#1B2E45"/>
+  </g>
+  <!-- Ship hull -->
+  <path d="M150 600 L200 560 L600 560 L650 600 Z" fill="#243D5C" opacity="0.6"/>
+  <rect x="250" y="530" width="300" height="30" fill="#2E5175" opacity="0.5" rx="3"/>
+  <rect x="300" y="500" width="200" height="30" fill="#3A6B9A" opacity="0.4" rx="3"/>
+  <!-- Second ship -->
+  <path d="M700 620 L740 580 L1050 580 L1090 620 Z" fill="#1B2E45" opacity="0.5"/>
+  <rect x="780" y="555" width="220" height="25" fill="#243D5C" opacity="0.4" rx="3"/>
+  <!-- Airplane -->
+  <g transform="translate(850, 100) rotate(-5)" opacity="0.4">
+    <path d="M0 0 L60 -8 L80 0 L60 8 Z" fill="#95BCD9"/>
+    <path d="M30 -5 L45 -25 L55 -5" fill="#95BCD9"/>
+    <path d="M30 5 L45 25 L55 5" fill="#95BCD9"/>
+  </g>
+</svg>

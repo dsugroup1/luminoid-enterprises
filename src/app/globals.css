@@ -1,26 +1,206 @@
 @import "tailwindcss";
 
+/* ============================================
+   LUMINOID ENTERPRISES — DESIGN TOKEN SYSTEM
+   Grounded & Human | Steel Blue + Off-White + Coral
+   Light, Airy, Warm but Serious
+============================================ */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* --- STEEL BLUE PALETTE (Primary Foundation) --- */
+  --blue-950: #0D1B2A;
+  --blue-900: #1B2E45;
+  --blue-800: #243D5C;
+  --blue-700: #2E5175;
+  --blue-600: #3A6B9A;
+  --blue-500: #4A84BC;
+  --blue-400: #6B9FCC;
+  --blue-300: #95BCD9;
+  --blue-200: #C2D9EC;
+  --blue-100: #E0EEF7;
+  --blue-50: #F0F7FC;
+
+  /* --- CORAL PALETTE (Accent / Action) --- */
+  --coral-700: #C0392B;
+  --coral-600: #D94F3D;
+  --coral-500: #E8604A;
+  --coral-400: #F07B68;
+  --coral-300: #F5A090;
+  --coral-100: #FDE8E5;
+  --coral-50: #FEF4F3;
+
+  /* --- OFF-WHITE & WARM NEUTRALS (Content Surfaces) --- */
+  --ivory-warm: #FDFAF6;
+  --ivory-pure: #FAF8F5;
+  --ivory-cool: #F5F3F0;
+  --white-pure: #FFFFFF;
+  --linen: #EDE9E3;
+  --sand: #D9D3C9;
+
+  /* --- NEUTRAL WARM GRAYS --- */
+  --gray-900: #1A1814;
+  --gray-700: #3D3A35;
+  --gray-600: #5C5751;
+  --gray-500: #7A756E;
+  --gray-400: #9E9890;
+  --gray-300: #C4BEB6;
+  --gray-200: #DDD9D4;
+  --gray-100: #F0EDE9;
+
+  /* --- STATUS COLORS --- */
+  --status-success: #2D8A5E;
+  --status-success-soft: #D4EDDF;
+  --status-warning: #D97706;
+  --status-warning-soft: #FEF3C7;
+  --status-danger: #C0392B;
+  --status-danger-soft: #FDE8E5;
+  --status-info: #3A6B9A;
+  --status-info-soft: #E0EEF7;
+
+  /* --- SEMANTIC TOKENS --- */
+  --bg-app: var(--ivory-pure);
+  --bg-surface: var(--white-pure);
+  --bg-surface-warm: var(--ivory-cool);
+  --bg-subtle: var(--gray-100);
+  --bg-blue-wash: var(--blue-50);
+  --bg-blue-light: var(--blue-100);
+  --bg-dark: var(--blue-900);
+  --bg-dark-deep: var(--blue-950);
+
+  --text-primary: var(--gray-900);
+  --text-secondary: var(--gray-600);
+  --text-muted: var(--gray-400);
+  --text-on-dark: var(--white-pure);
+  --text-on-dark-sub: var(--blue-300);
+
+  --border-warm: var(--linen);
+  --border-default: var(--gray-300);
+  --border-strong: var(--gray-500);
+  --border-dark: var(--blue-700);
+
+  --accent-primary: var(--coral-500);
+  --accent-hover: var(--coral-600);
+  --accent-deep: var(--coral-700);
+  --accent-soft: var(--coral-100);
+  --accent-softest: var(--coral-50);
+
+  --brand-primary: var(--blue-500);
+  --brand-hover: var(--blue-400);
+  --brand-deep: var(--blue-600);
+  --brand-soft: var(--blue-100);
+
+  /* --- TYPE SCALE --- */
+  --text-xs: 11px;
+  --text-sm: 13px;
+  --text-base: 15px;
+  --text-md: 17px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 30px;
+  --text-3xl: 38px;
+  --text-4xl: 48px;
+  --text-5xl: 58px;
+
+  /* --- SPACING SCALE (8px base) --- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* --- RADIUS --- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 28px;
+  --radius-pill: 999px;
+
+  /* --- SHADOWS --- */
+  --shadow-xs: 0 1px 2px rgba(26, 24, 20, 0.04);
+  --shadow-sm: 0 2px 4px rgba(26, 24, 20, 0.06), 0 1px 2px rgba(26, 24, 20, 0.04);
+  --shadow-md: 0 4px 12px rgba(26, 24, 20, 0.07), 0 2px 4px rgba(26, 24, 20, 0.04);
+  --shadow-lg: 0 8px 24px rgba(26, 24, 20, 0.09), 0 4px 8px rgba(26, 24, 20, 0.05);
+  --shadow-xl: 0 16px 48px rgba(26, 24, 20, 0.10), 0 8px 16px rgba(26, 24, 20, 0.06);
+  --shadow-blue: 0 8px 32px rgba(74, 132, 188, 0.22);
+  --shadow-coral: 0 8px 28px rgba(232, 96, 74, 0.28);
 }
 
+/* --- TAILWIND THEME INTEGRATION --- */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-playfair);
+  --font-body: var(--font-jakarta);
+
+  --color-blue-950: #0D1B2A;
+  --color-blue-900: #1B2E45;
+  --color-blue-800: #243D5C;
+  --color-blue-700: #2E5175;
+  --color-blue-600: #3A6B9A;
+  --color-blue-500: #4A84BC;
+  --color-blue-400: #6B9FCC;
+  --color-blue-300: #95BCD9;
+  --color-blue-200: #C2D9EC;
+  --color-blue-100: #E0EEF7;
+  --color-blue-50: #F0F7FC;
+
+  --color-coral-700: #C0392B;
+  --color-coral-600: #D94F3D;
+  --color-coral-500: #E8604A;
+  --color-coral-400: #F07B68;
+  --color-coral-300: #F5A090;
+  --color-coral-100: #FDE8E5;
+  --color-coral-50: #FEF4F3;
+
+  --color-ivory-warm: #FDFAF6;
+  --color-ivory-pure: #FAF8F5;
+  --color-ivory-cool: #F5F3F0;
+  --color-linen: #EDE9E3;
+  --color-sand: #D9D3C9;
+
+  --color-warm-gray-900: #1A1814;
+  --color-warm-gray-700: #3D3A35;
+  --color-warm-gray-600: #5C5751;
+  --color-warm-gray-500: #7A756E;
+  --color-warm-gray-400: #9E9890;
+  --color-warm-gray-300: #C4BEB6;
+  --color-warm-gray-200: #DDD9D4;
+  --color-warm-gray-100: #F0EDE9;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* --- BASE STYLES --- */
+body {
+  background: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: var(--text-base);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- ACCESSIBILITY: REDUCED MOTION --- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* --- FOCUS STYLES --- */
+:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
 }
